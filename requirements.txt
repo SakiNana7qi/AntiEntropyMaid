@@ -1,0 +1,22 @@
+# IM Message Summary Assistant - Dependencies
+
+# Configuration
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# WeChat (pywinauto)
+pywinauto>=0.6.8
+pywin32>=308
+
+# DingTalk (Webhook)
+requests>=2.31.0
+
+# LLM API
+openai>=1.6.0
+
+# Scheduler
+apscheduler>=3.10.0
+
+# Logging
+loguru>=0.7.2
